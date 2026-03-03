@@ -1,0 +1,2 @@
+# PintarNadi
+AI machine learning
